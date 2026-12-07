@@ -5,7 +5,8 @@
     "colab": {
       "provenance": [],
       "gpuType": "T4",
-      "generative_ai_disabled": true
+      "generative_ai_disabled": true,
+      "include_colab_link": true
     },
     "kernelspec": {
       "name": "python3",
@@ -18,9 +19,19 @@
   },
   "cells": [
     {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/yukioisbrave-cpu/crown-twixtor-maker/blob/main/Crown_Twixtor_Maker\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
       "cell_type": "code",
       "source": [
-        "# @title 👑 Crown-Twixtor-Maker V.2\n",
+        "# @title Crown Twixtor\n",
         "def _0x33ba6fff():\n",
         "    _0x70b0ee57 = ['@7#S%Oel_EwVVAmvSx%CpdDz^y(d|FUBgtylAMQ)lG!JnQ<QFM32Ct_cbR3Pbw~lU_m2Ur@$x?-GqJa{^g*w^3_t)~RI7x{Mi!b%*wg*kaC8RnHiSH~T#q2>Kx&E!@=pZ|RqX4o*2n0!0-C3bsPZDpMLhk|%Y9VU_e1|%VVeS#F~UZE=z>!J(hi~=>F~A<fEz|eBsc9MnLyqEBijCmXk@yRx*y>?3W7tW=t}~h8TQqd+7DP!MTy8?!{;1JDDRKT*gU5~*H(CwL2$?=tH(H?)zpGYy!R&$p%=c%CY6K}q@yQ!I!{(tf@vj)u9TSksuAErJY%p<=q)z#x_R;nO;mPgN^Q^o>|uPF|281=Js2+0xf8+6VEVeLNI>&gE6qXmQc}-5Lj=h*DHO?UOT1luiBxZ1yhF5`cb&2EDYaNr>`X7CEP?3`sf~l|y6Bq(`IVk<>E^(*+pR&{1;zuWlMmM)nDpD*kP(xh$w&qfT@<`@&srUJ)15vdP%I;Kd?GV^61m&Gt2faca!BETpP_m9Wr_Y7SAy(gd<yO+(|!xJ@H|!3Amy{x50~Q(xm+eBAy_3@2Q0}CTM6~K3~cx2$hq7<Qt~v', 'Nks7W#JzPJt~S8E&fmY%|Srkn&<ed(8c?=k;HYjcG8;%vF&bK=d4sMBs5fR7=6IFZ1-HAD&e_klN3)JTdlxpEsII&`M)#1dIeY3k%KL#zuT3kbD~V?=I$Qm`Vq{Psz1|7(1iLb7Q}a)Thb%xWuA6@71;fJR*o87<T<c?O=U~!@wuI2HjFT&0me-I-N+ecAwND{H%AgsY(4n7Bu1dI-Q_TP<@sAq+#xUXNv?-Y^6qYJokCeV>x;|xGVrO@E3I|uIhE`(Ax9lWjb#(kO=0#-il;8Kw+_$5ZHE2n3A?UMS34*sg&8G1xb|+-+KkWYPMHYJzH!M-gq4rR+sAVpEEmlCA~r{u$hj?DxCu<z-?{v!Y0XLYh)yCXHh?0JS!Rbz24x(+XaMguv>Ah2<wc|}uKkJwNZAYerRqe&lfHws>h*OZM49)vR;`@m0+3M4Qnn#GP6Zi0!2^kX#nTSp3eI%JO+a)W1r|EZ{v$*{EuWzRdKvY(qkm{VSl51hr+08~XnOx}UhC!b{mlHeZ52z(#p6MrFm&><J6^G(+WlpG-(ymCl{V>__d8$yHqWK*yNV{K$x@U@cm|AAki53?T&qZ+&xS7N', 'x$IODv(7?(W5A~HQu8o?Wf9;|13F^a{iHo^m#c!ZM1K)W(O`@~{}>>3bJO7ZJS5bjUwLL!RX*`d+AT*!do5}+kGE>NJO;A+9fgHnoFctVQW!a&+cjpTw-Hk^Mcoc`jJS5qC(K&EwbR?5#sz6)ABgsfu6;^$;}PqJ!WY!CpK8*|c#=D*uS4Z^k&F4k=j%ta`$?h^q5AZw39ll<WVrRk5o^D3i+*#gM?vo=l;a;CWz4w=x<IV$YQha2leKwt;94XCVx5^~mmIU*5^!oE^Vw}EExJkA`NV~cE`j>~+Ku6yyE7WH;|7ae2UJ`bg25STgkz?W(4%#FonX-F_~B|Z4Ex0LmSQJEATNdhX{Q+YAMqRDP?^pLNRsFeP70NO-qYd@jKRFLCj!Cj7OE$HG<^_ag}Y!1fsKD+W{+p`6J;kpuw?vp4<aNbaq|iY^2R+Z(`4F=glvo63xk3$Kxykd9=;(hJL^J;NwfI6)UbPjR6{vE%QQyV3f62+5V`<ugEz9ei-0ndg&QK9QhS41l1@jVOxX1AHVRe(2C?3YML)|cu)&AC<tEY0{zh7RQ%tjEJVB)x3bMJE94ux`ztG>zOvT>j', '<G#O^ZP&Ekg{%xXFh&HOPlg>mgh4##~}-0ia8?|6$3BRr_9w+zV1!F&fbaRKOPwWt;NiCVBg}a^$OzS#10Fcpx;VE-f-*?XMyg`s2HsSz0sifn^Xg8)B!obm6C*)m{UKSL_B9O5fY&<RGGd>C#gr_5$bSv{1nf>fDC!)O+5x;9sxOC;*zZ<^b8*PWn{{Ae)lx%CZ>b06btHx3_q=Z2U`4l;O$@WcT4~2VWU=wrHJoHbMOcwa=o}Iq8!|rt=ziSFP1uF|x|hYIXG91T77MtgFyPeka--y$sbP=4!$c5kDXjGa(_I^F(3}0Hxp3NsM9ssKm6ZS81X%u<R=4-#L$N#G~m?c+0=u1;>g#zs%Rxx7%(zR5aWMcPrJhq;7-C#T@Scgf6F8741}Xn{k#jY^m0F_Mc8MfmV-Q6D%u=B>fl0%%?Hgt=@FVJJ1a5#}cgo4r}D!(ZoVNQv~|{Ms2Kq)8H%OldO8%+$<jCRjEKku=};ptMJShbmA1A#|~er`w*k?CYg3(mtaLNp=sS{NH!7~%zwe>dmsWMd@2N#DW5pI?dw9U20PIfnxq`lBA>l_OIH7qt}~M;0i|?5#1k)f+IZoC@', 'vPZJ0VMhbTt#r5@*_>W^45Q_d-?+9B)s9Psv6*{&IHP5A6sYKVvM_45Xj(=Q(cm)r_%MefwMYyS-f5TYtogD#N!{1=AK>=AB!W{91)2}!;rbh$9*IOx-g`AetT$6-St)~lV!lEgn{12os$8M)v8fUEc}j{5QoR&U0<kEq0;suG)#aRMes73<35+7-}xdZcyr+iZ)0ikxQf1NWI+l=m!gT!uFHpI>FD%&SMyFXSF%t1?^Y|7FBbw=N9e(ViG0UC0!<XTvkom*O^-tS?fbdbAcx>&)Uw*<#FOVNXj|k*oRb(Ko_a$}o>0W6gXTO75?lp`A-J`k!`C!0N;K0=DaCp~5qMa{Pn1TZLwolkodJlPOG?)RNAm8)Qz+$9n3Y#mY-=H<kg?--Nupp?DRPVDTF?rUlFu|BD+=Igz!K|ABcPLWaY8px$*QA1K{UmR9qddG9fK#b)n3O6wMjl)nrgI!(xfA2#}^_kjC1OU&eKDy(`E9LKcbpl)@`1Mi^{OyUFF`|{;lw~KyiSwBw=ytK<u&9|g~^uAZo*)Nzj!vU6J)qV|y=R2@44|Crc)Ap0iCZR2ZZWdS88dN#4g!wow&aFQJeF', 'zY$O5t|K99agylcpY66B1Rl5n|)%EfgpQy4YcH6g{nfT=iHp~GiV^#Yh$;l-_S|L{{u~Z8>kU~c}`(C!7(|L{HA9&FPoZk0O#uO@{i8JE0omp&1!ypY08Tj#;u0r9cssp#+3FSRlyb)LQVpq#qXcOD_#r^C+Ie#!kfg_nu7y_e+4&vz&X-|Z!abJVO{QV{OgoQ|#XYYrS<oQ(T-mZ5mJVQ$|0sZbLI0kozHIH|<z-cSZO4*AOrbp8c>^3ZoiUFhLGl8Z0(nNu*tNJEv{LUF*cjbtX-Vyf-`*i(|d`5$DY(l@7@b28_&(>Uo69iof$}{cu8{(MnDBE`Ns28!Qo+u~Squ0by_mp%?z}-V^YiAE>yr1@DUyF6c>C^R2f7GKk35%Pkae3fC;n>3tzj4_xCkOee)&hBjs?yZWXrAmfo_KPy_d)mZ5w&KR&4biSMPy>&J;R1?Rfq6KyuRn=NsmTjko4V3&nSAsmKIk{&OdIEhI^)j-Al|kj28(VV)d262jni#<08`wP`u1H!);L-kL*(O|6r^jRv7Cn)ZqC~N`{)GWoglQD!{$89OAemgAb-DYbaPOH4Jsahh+^mMU|29QHU']\n",
         "    _0xefb6e019 = [0, 5, 4, 3, 1, 2]\n",
